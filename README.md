@@ -6,7 +6,7 @@
 
 A tiny, earnest kitchen robot — chef hat askew, a flour handprint on its
 cheek — proudly presenting a hilariously lopsided sourdough loaf: one tall
-golden dome, one sagging tail, scoring slashes, steam curls and all.
+golden dome, one sagging tail, scoring slashes, steam curls, pride sparkles and all.
 
 ## How it works
 

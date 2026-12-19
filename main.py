@@ -353,7 +353,7 @@ def flour_and_props():
         ellipse(rng.uniform(40, 984), rng.uniform(60, 820),
                 rng.uniform(2, 6), rng.uniform(2, 6), WHITE, rng.randint(60, 180))
     for cx, cy, r in ((196, 470, 30), (838, 420, 36), (866, 560, 24),
-                      (150, 640, 22), (764, 300, 20)):
+                      (150, 640, 22), (764, 300, 20), (712, 478, 17)):
         star(cx, cy, r, GOLD)
         star(cx, cy, r * 0.45, (255, 232, 160))
     heart(188, 560, 20, PINK)
